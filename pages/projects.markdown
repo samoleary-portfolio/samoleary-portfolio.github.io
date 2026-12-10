@@ -1,9 +1,11 @@
 ---
-layout: single
-title: Projects
+title: "Current Projects"
+layout: tag
 permalink: /projects/
+taxonomy: projects
+entries_layout: list
+author_profile: true
 ---
 
-## Projects
+Here is some of my recent work!
 
-Here are some examples of my work

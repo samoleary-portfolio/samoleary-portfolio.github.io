@@ -1,8 +1,19 @@
+main:
+ - title: Home
+   url: /
+ - title: About
+   url: /about/
+ - title: Current Projects 
+   url: /projects/
+ - title: Geography Coursework
+   url: /courses/
+
 docs:
-  - title: "Home"
-    url: /
-  - title: "About"
-    url: /about/
-  - title: "Projects"
-    url: /projects/
+  - title: "CV"
+    url: 
+  - title: "GitHub"
+    url: "https://github.com/samoleary-portfolio"
+  - title: "LinkedIn" 
+    url: "www.linkedin.com/in/sam-o-leary-013558300"
+  
   
