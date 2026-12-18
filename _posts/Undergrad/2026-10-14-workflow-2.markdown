@@ -1,6 +1,6 @@
 ---
 layout: single
-title:  "Remote Sensing workflow #2"
+title:  "Can a custom forest loss classification outperform Hansen?"
 header:
   teaser: /assets/images/RS/rs_wf2_f3.png
 date:   2026-12-9 11:44:00 -0400
@@ -8,8 +8,6 @@ tags:
  - remote-sensing
 ---
 
-
-# Can a custom forest loss classification outperform Hansen?
 
 In this study, we examine whether or not a custom forest loss classification can outperform Hansen. To identify an optimal study region, we calculate the forest disagreement area between Hansen and another major tree cover loss dataset, Potapov, ultimately selecting the Landsat tile that exhibited the most ‘disagreement’. This tile bordered the countries of Rwanda and Burundi. 
 

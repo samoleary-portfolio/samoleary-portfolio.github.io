@@ -1,12 +1,13 @@
 ---
 layout: single
-title:  "Remote Sensing workflow #1"
+title:  "Do remote sensing products agree on tree cover loss?"
 header:
   teaser: /assets/images/RS/rs_wf1.png
 date:   2026-12-9 11:44:00 -0400
 tags:
  - remote-sensing
 ---
+
 ![](/assets/images/RS/rs_wf1.png)
 
 [Map 1](https://code.earthengine.google.com/118cf288408136ebc0c2170e5e9b1f17): Comparison of Hansen and Potapov Tree Loss in Rwanda
