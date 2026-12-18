@@ -1,0 +1,51 @@
+---
+layout: single
+title:  "Remote Sensing workflow #2"
+header:
+  teaser: 
+date:   2026-12-9 11:44:00 -0400
+tags:
+ - remote-sensing
+---
+
+
+# Can a custom forest loss classification outperform Hansen?
+
+In this study, we examine whether or not a custom forest loss classification can outperform Hansen. To identify an optimal study region, we calculate the forest disagreement area between Hansen and another major tree cover loss dataset, Potapov, ultimately selecting the Landsat tile that exhibited the most ‘disagreement’. This tile bordered the countries of Rwanda and Burundi. 
+
+![](/assets/images/RS/rs_wf2_f1.png)
+Figure 1: Approximate Study Area
+
+Given the empirical significance of both Potapov and Hansen, finding an area where they disagree the most will be helpful in our analysis, as if two reputable datasets disagree substantially, it is likely that it will also disagree with our custom forest loss classification. 
+
+![](/assets/images/RS/rs_wf2_f2.png)
+[Figure 2](https://code.earthengine.google.com/18906c196b700fa14ba59d2aab0abab3): K-Means Classification of Study region; 6 groups (Code Linked)
+
+We then employed a weka K-means unsupervised classification with a variety of groups to identify the predominant land covers in the region (Figure 1). Table 1 shows the resulting classifications we chose inspired by the previous classification(Figure 2). 
+
+![](/assets/images/RS/rs_wf2_t1.png)
+Table 1: Land cover categories for the study area 
+
+We then collected 30-50 points for each land classification to run a Random Forest Supervised Classification (Figure 3).
+
+![](/assets/images/RS/rs_wf2_f3.png)
+[Figure 3](https://code.earthengine.google.com/5e10a18fcb6952afff75e091e206429b): Random Forest Land Cover Classification
+
+Figure 3 has several issues upon immediate inspection. Principally, it is incredibly apparent that it is overclassifying forest cover. When compared to the K-means Classification and a Google Earth Pro Satellite view of the area, it is apparent that there is less homogeneity than Figure 2 presents in this study area (Figure 1, Figure 2). This is exemplified by the ‘marbling’ of land cover present in Figures 1 and 2, and the lack thereof in Figure 3. In the areas with less vegetation, our  classification picks them up as forest, where Hansen classifies them differently.
+
+This claim is supported analytically when Hansen and this classification are directly compared. Utilizing the True Positive/True Negative/Balanced Rate employed by Adjognon (2018), we contrast the land cover decisions of our Random Forest and Hansen's at different forest cover thresholds.
+
+![](/assets/images/RS/rs_wf2_f4.png)
+[Figure 4]"https://code.earthengine.google.com/1fd40e476e2d219bf091509c9cec291d): Agreement/disagreement between our classification and Hansen; 10% threshold
+
+Figure 4 indicates some agreement between our classification and the Hansen data set when the threshold for what constitutes tree cover in Hansen is at 10%. However, when that threshold is raised to the more stringent level of 40% the agreement area drops dramatically (Figure 5).
+
+![](/assets/images/RS/rs_wf2_f5.png)
+[Figure 5](https://code.earthengine.google.com/1fd40e476e2d219bf091509c9cec291d): Agreement/disagreement between our classification and Hansen; 40% threshold
+
+Agreement area drops to zero when the threshold is raised to 50%(Figure 6). The decreasing trend in agreement area as the threshold for tree cover becomes more strict, coupled with the consistent overestimation by our model (shown by band 3 area), demonstrates that our model overestimates tree cover to a considerable extent. To improve our classification, we should make it more sensitive to different types of vegetation, such as shrubs and grassier areas that may be classified as forest. Given the Hansen dataset does this to a much greater degree than ours, its more strict definition of what constitutes tree cover is conceivable. 
+
+![](/assets/images/RS/rs_wf2_f6.png)
+[Figure 6](https://code.earthengine.google.com/1fd40e476e2d219bf091509c9cec291d): Agreement/disagreement between our classification and Hansen; 50% threshold
+
+

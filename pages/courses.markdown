@@ -1,5 +1,5 @@
 ---
-title: "Geography Coursework"
+title: "Undergraduate Coursework"
 layout: tag
 permalink: /courses/
 taxonomy: courses
@@ -8,4 +8,6 @@ author_profile: true
 ---
 
 Here is some of my recent work for my Geography Courses!
+
+
 

@@ -1,5 +1,5 @@
 ---
-title: "Current Projects"
+title: "Projects"
 layout: tag
 permalink: /projects/
 taxonomy: projects
