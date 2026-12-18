@@ -2,7 +2,7 @@
 layout: single
 title:  "Remote Sensing workflow #2"
 header:
-  teaser: 
+  teaser: /assets/images/RS/rs_wf2_f3.png
 date:   2026-12-9 11:44:00 -0400
 tags:
  - remote-sensing

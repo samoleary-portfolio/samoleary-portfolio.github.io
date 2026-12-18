@@ -3,7 +3,7 @@ title: "Undergraduate Coursework"
 layout: tag
 permalink: /courses/
 taxonomy: courses
-entries_layout: list
+entries_layout: grid
 author_profile: true
 ---
 
