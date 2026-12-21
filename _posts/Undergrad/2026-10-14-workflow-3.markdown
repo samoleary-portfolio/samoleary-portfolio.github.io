@@ -18,13 +18,13 @@ Validation points were trained in Tanzania using land cover images from 2018-202
 Figure 1 shows the distribution of these points across three land covers - natural forests, artificially planted woodlots, and ‘other’.
 
 ![](/assets/images/RS/rs_wf3_f1.png)
-Figure 1: Histogram of Samples
+[Figure 1](https://code.earthengine.google.com/31f23907bdb9f72cd9c18e27de277e3f): Histogram of Samples (code linked)
 
 Analysts identified the majority of points as ‘other’, indicating a variety of land cover present in the study area. Natural forest made up the next largest land cover at 183, with woodlots the least present one at 45. 
 
 With these points in mind, we turn to our study area - Southwestern Rwanda and Northeastern Burundi. 
 ![](/assets/images/RS/rs_wf3_f2.png)
-Figure 2: Training Collection Area and Study Area
+[Figure 2](https://code.earthengine.google.com/f876bbdc5b443775534d996ee0b1f566): Training Collection Area and Study Area
 
 Figure 2 demonstrates considerable overlap between the study area (box in the aforementioned location) and Tanzania. As a result of this, the majority of the Study Area will be classified by the same Random Forest model as the Training Collection Area, hindering our efforts to see if a signal can be extended from points collected in one location to other places. Despite this, we will focus our analysis on the part of the study area not in the Training Collection Area. 
 
@@ -33,14 +33,14 @@ Figure 2 demonstrates considerable overlap between the study area (box in the af
 We will now look at the results of our analysis. 
 
 ![](/assets/images/RS/rs_wf3_f3.png)
-Figure 3: Training Collection Area Classification, 2018
+[Figure 3](https://code.earthengine.google.com/f876bbdc5b443775534d996ee0b1f566): Training Collection Area Classification, 2018
 
 Figure 3 shows the results of the Random Forest Classification for the Training Area in 2018. The spread of color in Figure 3 mirrors the spread of values in Figure 1, with the gray ‘other’ being by far the most dominant land cover. It also shows sizable natural forests (green) in the south and west of the country, as well as large woodlots (orange) in the south and west. Upon initial visual analysis, the size of woodlots seem suspect, as most woodlots are much smaller than the ones present in Figure 3. Despite this, it paints a decent picture of what land covers are present in Tanzania
 
 Turning now to our study area, Figure 4 shows the results of the the Random Forest Classification in Southern Rwanda, Northern Burundi, and a portion of Tanzania
 
 ![](/assets/images/RS/rs_wf3_f4.png)
-Figure 4: Classification of Study Area, 2018
+[Figure 4](https://code.earthengine.google.com/ffefbf099cea3f44294c930dd736d959): Classification of Study Area, 2018
 
 This area is considerably more forested than the training area. The size of the woodlots also appear to be more reasonable. Furthermore, prior analysis of this region roughly supports the classifications present. 
 
