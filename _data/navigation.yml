@@ -1,8 +1,6 @@
 main:
  - title: Home
    url: /
- - title: About
-   url: /about/
  - title: Projects 
    url: /projects/
  - title: Undergraduate Coursework
@@ -10,10 +8,10 @@ main:
 
 docs:
   - title: "CV"
-    url: 
+    url: /assets/html/OLeary_CV.pdf
   - title: "GitHub"
-    url: "https://github.com/samoleary-portfolio"
+    url: https://github.com/samoleary-portfolio
   - title: "LinkedIn" 
-    url: "www.linkedin.com/in/sam-o-leary-013558300"
+    url: https://www.linkedin.com/in/sam-o-leary-013558300/
   
   

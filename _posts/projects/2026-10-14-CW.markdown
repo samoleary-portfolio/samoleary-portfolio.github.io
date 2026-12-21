@@ -1,0 +1,18 @@
+---
+layout: single
+title:  " The Geospatial Methods Crosswalk"
+header:
+  teaser: /assets/images/projects/crosswalk_ex.jpg
+date:   2026-12-9 11:44:00 -0400
+tags:
+ - projects
+---
+
+![](/assets/images/projects/crosswalk_ex.jpg)
+
+Learning analytical geospatial methods is a difficult process that is complicated by the number of platforms available to accomplish a given task. Although technical skills and concepts often carry across platforms, the nuances and quirks of many programming languages and GIS software make it difficult to do the same with workflows. Ergo, the creation of a ‘crosswalk’ between the major geospatial platforms would allow students, educators, and professionals to quickly and effectively compare workflows, smoothing the process of learning how to use an additional platform without the use of AI.
+
+Here is the link to the [crosswalk site](https://geomethods.github.io) and [repository](https://github.com/geomethods/geomethods.github.io)
+
+
+

@@ -35,7 +35,7 @@ We will now look at the results of our analysis.
 ![](/assets/images/RS/rs_wf3_f3.png)
 Figure 3: Training Collection Area Classification, 2018
 
-Figure 3 shows the results of the Random Forest Classification for the Training Area in 2018. The spread of color in Figure 3 mirrors the spread of values in Figure 1, with the gray ‘other’ being by far the most dominant land cover. It also shows sizable natural forests (green) in the south and west of the country, as well as large woodlots (orange) in the south and west. Upon initial visual analysis, the size of woodlots seem suspect, as most woodlots are much smaller than the ones present in Figure 3. Despite this, it paints a decent picture of what landcovers are present in Tanzania
+Figure 3 shows the results of the Random Forest Classification for the Training Area in 2018. The spread of color in Figure 3 mirrors the spread of values in Figure 1, with the gray ‘other’ being by far the most dominant land cover. It also shows sizable natural forests (green) in the south and west of the country, as well as large woodlots (orange) in the south and west. Upon initial visual analysis, the size of woodlots seem suspect, as most woodlots are much smaller than the ones present in Figure 3. Despite this, it paints a decent picture of what land covers are present in Tanzania
 
 Turning now to our study area, Figure 4 shows the results of the the Random Forest Classification in Southern Rwanda, Northern Burundi, and a portion of Tanzania
 

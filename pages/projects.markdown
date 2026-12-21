@@ -3,7 +3,7 @@ title: "Projects"
 layout: tag
 permalink: /projects/
 taxonomy: projects
-entries_layout: list
+entries_layout: grid
 author_profile: true
 ---
 

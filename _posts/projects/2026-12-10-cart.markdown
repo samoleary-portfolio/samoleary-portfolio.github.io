@@ -1,0 +1,15 @@
+---
+title: "Cartography"
+layout: tag
+header:
+  teaser: /assets/images/projects/marina_draft.png
+taxonomy: cart
+entries_layout: grid
+author_profile: true
+date:   2026-12-9 11:44:00 -0400
+tags:
+ - projects
+---
+
+Maps created in GEOG0271: Cartography, as well as freelance work 
+
